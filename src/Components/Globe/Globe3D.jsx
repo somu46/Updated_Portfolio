@@ -183,11 +183,11 @@ function Marker({
             className={cn(
               "cursor-pointer overflow-hidden rounded-full bg-neutral-900 shadow-lg transition-transform duration-200",
               hovered &&
-                "scale-125 shadow-xl ring-1 ring-white/50"
+                "scale-150 shadow-xl ring-1 ring-white/50"
             )}
            style={{
-   width:"10px",
-   height:"10px"
+   width:"20px",
+   height:"20px"
 }}
             onMouseEnter={
               handlePointerEnter
@@ -202,9 +202,11 @@ function Marker({
               alt={
                 marker.label || "Marker"
               }
-              className="h-full w-full object-cover"
+              className=""
               draggable={false}
             />
+            <p className="text-xl test-red-500">{marker.Name}</p>
+            <p>{marker.label}</p>
           </div>
         </Html>
       </group>

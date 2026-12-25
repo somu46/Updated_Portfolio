@@ -7,13 +7,17 @@ function Globe() {
       lat: 22.5726,
       lng: 88.3639,
       src: Somu,
-      label: "Kolkata"
+      label: "Kolkata",
+      cat : "Owner",
+      Name : "Soumyajit Ray"
     },
     {
       lat: 8.6698,
       lng: 7.0360,
       src: "https://i.pravatar.cc/150?img=1",
-      label: "Abuja,Nigeria"
+      label: "Abuja,Nigeria",
+      cat : "Cilent",
+      Name : "Emmanuel Chijioke Membis"
     }
   ];
 
